@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.0/css/bootstrap.min.css">
+    <script src="../bootstrap-5.3.0/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            background-color: whitesmoke;
+        }
+
+        input[type="text"] {
+            border-radius: 10px;
+            height: 40px;
+            width: 100%;
+        }
+
+        input[type="email"] {
+            border-radius: 10px;
+            height: 40px;
+            width: 100%;
+        }
+
+        input[type="password"] {
+            border-radius: 10px;
+            height: 40px;
+            width: 100%;
+        }
+
+        input[type="tel"] {
+            border-radius: 10px;
+            height: 40px;
+            width: 100%;
+        }
+        .card{
+            /* margin-left: 20px; */
+            padding-left: 20px;
+
+        }
+        img{
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <div class="container">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4  my-5" >
+                        <div class="h-100">
+                            <div class="card">
+                                <img src="../Home/image/registerimg.png" alt="" height="200px" width="200px">
+                                <h4>On registering, you can</h4>
+                                <ul>
+                                    <li>Build your profile and let recuiters find you</li>
+                                    <li>Get job postings delivered right to your email</li>
+                                    <li>Find a job and grow your career</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-8 bg-white my-5" style="height: 800px;">
+                        <div class="h-100">
+                            <h3 style="padding-top: 20px;">Create your Skill2Job profile</h3>
+                            <br>
+                            <br>
+                            <form action="" >
+                                <label for="txtName">Full Name <sup>*</sup></label><br>
+                                <input type="text"  id="txtName" placeholder="What is your name?">
+                                <br>
+                                <br>
+                                <label for="txtEmail">Email ID <sup>*</sup></label><br>
+                                <input type="email" id="txtEmail" placeholder="Tell us your Email ID">
+
+                                <br>
+                                <br>
+                                <label for="pass">Password <sup>*</sup></label><br>
+                                <input type="password"  id="pass" min="6"
+                                    placeholder="(Minimum 6 characters)">
+                                <br>
+                                <br>
+                                <label for="tel">Mobile number <sup>*</sup></label><br>
+                                <input type="tel" maxlength="14" value="+91 " id="tel" >
+                                <br>
+                                <br>
+                                <label for="btn">Work status <sup>*</sup></sup></label><br>
+                                <input type="button" value="I'm experienced">
+                                <input type="button" value="I'm a fresher">
+                                <br>
+                                <br>
+                                <label for="resume">Resume <sup>*</sup></label><br>
+                                <input type="file" value="Resume" id="resume" required>
+                                <br><br>
+                                <p>By clicking Register, you agree to the <a href="#">Terms and Condition & Privacy
+                                        Policy</a> of Skill2Job.com</p>
+                                <br>
+                                
+                                <!-- <input type="button" value="Register" formnovalidate formaction="./register" formtarget="_blank"> -->
+                                 <input type="image" src="../Home/image/button.jpeg" width="120px" formnovalidate formaction="./register" formtarget="_blank">
+
+
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

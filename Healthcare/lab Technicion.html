@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab Technicians – Skill2Job</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="./Bootstrap/bootstrap-5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <script src="./Bootstrap/bootstrap-5.3.0/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    body {
+      background-color: #f5f7fb;
+    }
+
+    .job-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 6px 22px rgba(0,0,0,0.06);
+    }
+
+    .job-title {
+      font-weight: 600;
+      font-size: 20px;
+    }
+
+    .company {
+      color: #6c757d;
+      font-size: 14px;
+    }
+
+    .job-meta span {
+      margin-right: 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .featured-box {
+      background: #fff;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="home.html">Skill2Job</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="../Home/home.html">Home</a></li>
+
+                        <li class="nav-item-dropdown" style="position: relative;">
+                            <a class="nav-link dropdown-toggle" href="#" id="jobsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Jobs</a>
+                            <ul class="dropdown-menu" aria-labelledby="jobsDropdown">
+                                <li><a class="dropdown-item" href="#">Information Technology</a></li>
+                                <li><a class="dropdown-item" href="#">Marketing</a></li>
+                                <li><a class="dropdown-item" href="#">UI/UX</a></li>
+                                <li><a class="dropdown-item" href="#">Finance</a></li>
+                                <li><a class="dropdown-item" href="#">Healthcare</a></li>
+                                <li><a class="dropdown-item" href="../datascienceJob/datascienceJobhome.html">Data
+                                        Sciences</a></li>
+
+                            </ul>
+                        </li>
+
+                        <ul class="navbar-nav ms-auto">
+
+                            <li class="nav-item-dropdown" style="position: relative;">
+                                <a class="nav-link dropdown-toggle" href="#" id="jobsDropdown" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">Companies</a>
+                                <ul class="dropdown-menu" aria-labelledby="jobsDropdown">
+                                    <li><a class="dropdown-item" href="#">TCS</a></li>
+                                    <li><a class="dropdown-item" href="#">Wipro</a></li>
+                                    <li><a class="dropdown-item" href="#">Flipkart</a></li>
+                                    <li><a class="dropdown-item" href="#">Zomato</a></li>
+                                    <li><a class="dropdown-item" href="#">Blinkit</a></li>
+
+                                </ul>
+
+
+                                <!-- <li class="nav-item"><a class="nav-link" href="#">Companies</a></li> -->
+                            <li class="nav-item"><a class="nav-link" href="#">Employeer</a></li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="register.html">Register</a>
+
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">
+                                    Sign In
+                                </a>
+                            </li>
+                        </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <div class="modal fade" id="loginModal">
+            <div class="modal-dialog">
+                <div class="modal-content">
+
+                    <div class="modal-header">
+                        <h5 class="modal-title">Sign In</h5>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <form>
+                            <div class="mb-3">
+                                <label>Email</label>
+                                <input type="email" class="form-control" placeholder="Enter Email">
+                            </div>
+
+                            <div class="mb-3">
+                                <label>Password</label>
+                                <input type="password" class="form-control" placeholder="Enter Password">
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100">Login</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+<!-- image -->
+<div class="container my-4">
+    <img src="./lab Technicion.jpg" alt="Lab Technicians" class="img-fluid w-100" style="max-height: 300px; object-fit: cover;">
+</div>
+
+<!-- filter -->
+<div class="container my-4">
+  <div class="row">
+
+    <!-- LEFT SIDEBAR -->
+     <div class="col-md-3">
+                <div class="filter-placeholder">
+                    <div class="row text-black p-3">
+                            <div class="h-100">
+                                <h2>All Filter</h2>
+                                <hr>
+
+                                <form action="">
+                                    <label for=""><b>Work mode</b></label> <br> <br>
+                                    <input type="checkbox"> Work from office <br>
+                                    <input type="checkbox"> Hybrid <br>
+                                    <input type="checkbox"> Remote <br>
+                                    <hr>
+
+                                    <label for=""><b>Experience</b></label> <br> <br>
+                                    <input type="range" min="0" max="30">
+                                    <hr>
+
+                                    <label for=""><b>Salary</b></label> <br> <br>
+                                    <input type="checkbox"> 0-3 Lakhs <br>
+                                    <input type="checkbox"> 3-6 Lakhs <br>
+                                    <input type="checkbox"> 6-10 Lakhs <br>
+                                    <input type="checkbox"> 10-15 Lakhs <br>
+                                    <input type="checkbox"> 15+ Lakhs <br>
+                                    <br>
+                                    <input type="button  " value="Apply" class="btn btn-dark btn-sm" onclick="applyApply()">
+
+                                    <hr>
+
+                                     <!-- Education (Healthcare) -->
+                                    <label class="fw-bold">Education</label><br>
+                                    <input type="checkbox"> Diploma (ANM / GNM / DMLT)<br>
+                                    <input type="checkbox"> B.Sc (Nursing / MLT / Allied Health)<br>
+                                    <input type="checkbox"> MBBS<br>
+                                    <input type="checkbox"> MD / MS / DNB<br>
+                                    <input type="checkbox"> B.Pharm / D.Pharm<br>
+                                    <input type="checkbox"> MBA / MHA (Hospital Administration)<br>
+
+                                    <input type="button  " value="Apply" class="btn btn-dark btn-sm" onclick="applyApply()">
+                                    <hr>
+
+                                    <hr>
+
+                                     <!-- Posted By (Healthcare) -->
+                                      <label class="fw-bold">Posted by</label><br>
+                                      <input type="checkbox"> Hospital / Clinic<br>
+                                      <input type="checkbox"> Diagnostic Lab<br>
+                                      <input type="checkbox"> Healthcare Company<br>
+                                      <input type="checkbox"> Recruitment Agency<br>
+
+                                      <input type="button  " value="Apply" class="btn btn-dark btn-sm" onclick="applyApply()">
+
+                                    <hr>
+
+                                    <label for=""><b>Location</b></label><br><br>
+                                    <input type="checkbox">C Delhi / NCR <br>
+                                    <input type="checkbox"> Bengaluru <br>
+                                    <input type="checkbox"> Mumbai <br>
+                                    <input type="checkbox"> Patna <br>
+                                    <input type="checkbox"> Kolakata <br>
+                                    <br>
+                                    <input type="button  " value="Apply" class="btn btn-dark btn-sm" onclick="applyApply()">
+
+
+
+                                </form>
+                            </div>
+
+                        
+                    </div>
+                </div>
+            </div>
+
+    <!-- CENTER JOB DETAILS -->
+    <div class="col-md-6">
+
+      <!-- Job Card 1 -->
+      <div class="job-card mb-4">
+        <h4 class="job-title">Lab Technician</h4>
+        <p class="company">Apollo Diagnostics · Patna</p>
+
+        <div class="job-meta mb-3">
+          <span>🕒 0–2 Years</span>
+          <span>📍 Patna</span>
+          <span>🗓 1 day ago</span>
+        </div>
+
+        <hr>
+
+        <p><strong>Qualification:</strong> DMLT / BMLT</p>
+
+        <ul>
+          <li>Collect blood and other samples</li>
+          <li>Perform routine laboratory tests</li>
+          <li>Maintain lab equipment and hygiene</li>
+          <li>Prepare test reports</li>
+        </ul>
+
+        <button class="btn btn-primary" data-bs-toggle="modal"
+        data-bs-target="#applyModal">Apply Now</button>
+        <button class="btn btn-outline-secondary ms-2">Save</button>
+      </div>
+
+      <!-- Job Card 2 -->
+      <div class="job-card mb-4">
+        <h4 class="job-title">Pathology Lab Technician</h4>
+        <p class="company">City Diagnostics · Patna</p>
+
+        <div class="job-meta mb-3">
+          <span>🕒 1–3 Years</span>
+          <span>📍 Patna</span>
+          <span>🗓 2 days ago</span>
+        </div>
+
+        <hr>
+
+        <p><strong>Qualification:</strong> DMLT / B.Sc MLT</p>
+
+        <ul>
+          <li>Handle pathology and microbiology tests</li>
+          <li>Operate lab instruments</li>
+          <li>Ensure accurate reporting</li>
+        </ul>
+
+        <button class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#applyModal"
+        data-job="Lab Technician – Apollo Diagnostics">
+  Apply Now
+</button>
+      </div>
+
+      <!-- Job Card 3 -->
+      <div class="job-card">
+        <h4 class="job-title">Radiology Lab Technician</h4>
+        <p class="company">Max Healthcare · Gaya</p>
+
+        <div class="job-meta mb-3">
+          <span>🕒 1–4 Years</span>
+          <span>📍 Gaya</span>
+          <span>🗓 1 week ago</span>
+        </div>
+
+        <hr>
+
+        <p><strong>Qualification:</strong> DMRT / B.Sc Radiology</p>
+
+        <ul>
+          <li>Assist in X-ray and imaging procedures</li>
+          <li>Operate radiology equipment</li>
+          <li>Ensure patient safety</li>
+        </ul>
+
+        <button class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#applyModal"
+        data-job="Lab Technician – Apollo Diagnostics">
+  Apply Now
+</button>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <div class="col-md-3">
+
+      <div class="featured-box mb-4">
+        <h6 class="fw-bold">Featured Diagnostic Centers</h6>
+        <ul class="list-unstyled mt-3">
+          <li>✔ Apollo Diagnostics</li>
+          <li>✔ Dr. Lal PathLabs</li>
+          <li>✔ SRL Diagnostics</li>
+          <li>✔ Thyrocare</li>
+        </ul>
+        <a href="#" class="btn btn-link p-0">View all labs</a>
+      </div>
+
+      <div class="featured-box">
+        <h6 class="fw-bold">Similar Jobs</h6>
+
+        <ul class="list-unstyled mt-3">
+          <li class="mb-3">
+            <strong>Blood Bank Technician</strong><br>
+            <small class="text-muted">AIIMS · Patna</small><br>
+            <small class="text-muted">1–3 yrs · Full-time</small>
+          </li>
+
+          <li class="mb-3">
+            <strong>Microbiology Technician</strong><br>
+            <small class="text-muted">SRL Diagnostics · Ranchi</small><br>
+            <small class="text-muted">2–4 yrs · Day shift</small>
+          </li>
+
+          <li class="mb-3">
+            <strong>Sample Collection Executive</strong><br>
+            <small class="text-muted">Dr. Lal PathLabs · Gaya</small><br>
+            <small class="text-muted">0–2 yrs · Field</small>
+          </li>
+        </ul>
+
+        <a href="#" class="btn btn-link p-0">
+          View more similar jobs →
+        </a>
+      </div>
+
+    </div>
+  </div>
+</div>
+      
+<!-- Apply Modal -->
+    <div class="modal fade" id="applyModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="applyModalLabel">Apply for Job</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="number" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="number" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="city" class="form-label">City</label>
+                            <input type="text" class="form-control" id="city" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="experience" class="form-label">Experience (in years)</label>
+                            <input type="number" class="form-control" id="experience" min="0" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="resume" class="form-label">Resume</label>
+                            <input type="file" class="form-control" id="resume" accept=".pdf,.doc,.docx" required>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="declaration" required>
+                            <label class="form-check-label" for="declaration">I declare that the information provided is true and accurate.</label>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Submit Application</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+</body>
+</html>

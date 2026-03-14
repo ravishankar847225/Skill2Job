@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Jobs</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.0/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="./css/IT.css">
+    <script src="../bootstrap-5.3.0/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Skill2Job</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../Home/home.html">Home</a></li>
+                    <li class="nav-item-dropdown" style="position: relative;">
+                        <a class="nav-link dropdown-toggle" href="#" id="jobsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Jobs</a>
+                        <ul class="dropdown-menu" aria-labelledby="jobsDropdown">
+                            <li><a class="dropdown-item" href="./IT.html">Information Technology</a></li>
+                            <li><a class="dropdown-item" href="../project/marketting.html">Marketing</a></li>
+                            <li><a class="dropdown-item" href="../projectcom/main.html">UI/UX</a></li>
+                            <li><a class="dropdown-item" href="../Healthcare/Home.html">Health Care</a></li>
+                            <li><a class="dropdown-item" href="../datascienceJob/datascienceJobhome.html">Data
+                                    Sciences</a></li>
+
+                        </ul>
+                    </li>
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item-dropdown" style="position: relative;">
+                            <a class="nav-link dropdown-toggle" href="#" id="jobsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Companies</a>
+                            <ul class="dropdown-menu" aria-labelledby="jobsDropdown">
+                                <li><a class="dropdown-item" href="#">TCS</a></li>
+                                <li><a class="dropdown-item" href="#">Wipro</a></li>
+                                <li><a class="dropdown-item" href="#">Flipkart</a></li>
+                                <li><a class="dropdown-item" href="#">Zomato</a></li>
+                                <li><a class="dropdown-item" href="#">Blinkit</a></li>
+
+                            </ul>
+
+
+                            <!-- <li class="nav-item"><a class="nav-link" href="#">Companies</a></li> -->
+                        <li class="nav-item"><a class="nav-link" href="#">Employeer</a></li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="register.html">Register</a>
+
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">
+                                Sign In
+                            </a>
+                        </li>
+                    </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="modal fade" id="loginModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Sign In</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label>Email</label>
+                            <input type="email" class="form-control" placeholder="Enter Email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Password</label>
+                            <input type="password" class="form-control" placeholder="Enter Password">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100">Login</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    </nav>
+    <header>
+        <h1>IT Job Portal</h1>
+        <p>Find your dream IT job today</p>
+    </header>
+    <section>
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Filter Placeholder (Left Sidebar) -->
+                <div class="col-md-3">
+                    <div class="filter-placeholder">
+                        <div class="row text-black p-3">
+                            <div class="h-100">
+                                <h2>All Filter</h2>
+                                <hr>
+
+                                <form action="">
+                                    <label for=""><b>Work mode</b></label> <br> <br>
+                                    <input type="checkbox"> Work from office <br>
+                                    <input type="checkbox"> Hybrid <br>
+                                    <input type="checkbox"> Remote <br>
+                                    <hr>
+
+                                    <label for=""><b>Experience</b></label> <br> <br>
+                                    <input type="range" min="0" max="30">
+                                    <hr>
+
+                                    <label for=""><b>Salary</b></label> <br> <br>
+                                    <input type="checkbox"> 0-3 Lakhs <br>
+                                    <input type="checkbox"> 3-6 Lakhs <br>
+                                    <input type="checkbox"> 6-10 Lakhs <br>
+                                    <input type="checkbox"> 10-15 Lakhs <br>
+                                    <input type="checkbox"> 15+ Lakhs <br>
+                                    <br>
+                                    <input type="button" value="Apply" onclick="applyApply()">
+
+                                    <hr>
+
+                                    <label for=""><b>Education</b></label> <br> <br>
+
+                                    <input type="checkbox"> Any Postgraduate <br>
+                                    <input type="checkbox"> MBA/PGDM <br>
+                                    <input type="checkbox"> Any Graduate <br>
+                                    <input type="checkbox"> B.Tech/B.E <br>
+                                    <input type="checkbox"> CA <br>
+
+                                    <input type="button" value="Apply" onclick="applyEducation()">
+
+
+                                    <hr>
+
+                                    <label for=""><b>Posted by</b></label> <br> <br>
+                                    <input type="checkbox"> Company Jobs <br>
+                                    <input type="checkbox"> Consultant Jobs <br>
+                                    <br>
+                                    <input type="button" value="Apply" onclick="applyPostedby()">
+
+                                    <hr>
+
+                                    <label for=""><b>Location</b></label><br><br>
+                                    <input type="checkbox">C Delhi / NCR <br>
+                                    <input type="checkbox"> Bengaluru <br>
+                                    <input type="checkbox"> Mumbai <br>
+                                    <input type="checkbox"> Patna <br>
+                                    <input type="checkbox"> Kolakata <br>
+                                    <br>
+                                    <input type="button" value="Apply" onclick="applyLocation()">
+
+
+
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Content Area  -->
+                <div class="col-md-8">
+                    <div class="container mt-4">
+                        <h2 class="mb-4">IT Job Listings</h2>
+
+                        <!-- Job Post 1 -->
+                        <div class="job-post">
+                            <a href="./job1.html" target="_self">
+                                <div class="row">
+                                    <div class="col-md-8">
+                                        <div class="job job-title">Windows Active Directory Administrator</div>
+                                        <div class="job company-name">Capgemini</div>
+                                        <div class="job rating">3.7 ★</div>
+                                        <div class="job reviews">51407 Reviews</div>
+                                        <div class="job experience">📅4-9 Yrs</div>
+                                        <div class="job location">📍Mumbai, Pune, Bengaluru</div>
+                                        <div class="job description">Experience in Windows Server OS, Active Directory,
+                                            DNS, DHCP, and GPO</div>
+                                        <div class="job tags">active directory cloud windows active directory automation
+                                            design dns windows server access control</div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="job posted-time">21 days ago</div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Job Post 2 -->
+                        <div class="job-post">
+                            <a href="./job2.html" target="_self">
+                                <div class="row">
+                                    <div class="col-md-8">
+                                        <div class="job-title">Cloud Engineer</div>
+                                        <div class="company-name">TCS</div>
+                                        <div class="rating">4.1 ★</div>
+                                        <div class="reviews">89234 Reviews</div>
+                                        <div class="experience">📅5-10 Yrs</div>
+                                        <div class="location">📍Hyderabad, Chennai, Delhi</div>
+                                        <div class="description">Expertise in AWS, Azure, Kubernetes, and DevOps tools
+                                        </div>
+                                        <div class="tags">aws azure kubernetes devops cloud computing automation</div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="posted-time">15 day ago</div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Job Post 3 -->
+                        <div class="job-post">
+                            <a href="./job3.html" target="_self">
+                                <div class="row">
+                                    <div class="col-md-8">
+                                        <div class="job-title">Full Stack Developer</div>
+                                        <div class="company-name">Infosys</div>
+                                        <div class="rating">3.9 ★</div>
+                                        <div class="reviews">67890 Reviews</div>
+                                        <div class="experience">📅3-7 Yrs</div>
+                                        <div class="location">📍Bengaluru, Noida, Pune</div>
+                                        <div class="description">Proficiency in React, Node.js, MongoDB, and REST APIs
+                                        </div>
+                                        <div class="tags">react node.js mongodb javascript full stack development api
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="posted-time">1 Month ago</div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Job Post 4 -->
+                        <div class="job-post">
+                            <a href="./job4.html" target="_self">
+                                <div class="row">
+                                    <div class="col-md-8">
+                                        <div class="job-title">Cybersecurity Analyst</div>
+                                        <div class="company-name">Wipro</div>
+                                        <div class="rating">4.0 ★</div>
+                                        <div class="reviews">45678 Reviews</div>
+                                        <div class="experience">📅4-8 Yrs</div>
+                                        <div class="location">📍Mumbai, Kolkata, Ahmedabad</div>
+                                        <div class="description">Knowledge of firewalls, intrusion detection, and
+                                            ethical hacking</div>
+                                        <div class="tags">cybersecurity firewalls intrusion detection ethical hacking
+                                            network security</div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="posted-time">29 days ago</div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Job Post 5 -->
+                        <div class="job-post">
+                            <div class="row">
+                                <div class="col-md-8">
+                                    <div class="job-title">Data Scientist</div>
+                                    <div class="company-name">Accenture</div>
+                                    <div class="rating">4.2 ★</div>
+                                    <div class="reviews">78901 Reviews</div>
+                                    <div class="experience">📅3-6 Yrs</div>
+                                    <div class="location">📍Gurgaon, Bengaluru, Chennai</div>
+                                    <div class="description">Experience with Python, R, machine learning algorithms, and
+                                        big data tools</div>
+                                    <div class="tags">python r machine learning big data analytics</div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="posted-time">25 days ago</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Add more job posts as needed -->
+                    </div>
+                </div>
+
+                <!-- Government IT Jobs Container (Right Side, Vertical)-->
+                <!-- <div class="col-md-3">
+                <br><br><br>
+                <div class="government-jobs-container mt-4">
+                    <h3 class="mb-4">Government IT Jobs</h3>
+                    <div class="vertical-container">
+                        <ul class="list-unstyled">
+                            <li><a href="#" target="_blank">Upcoming Software Engineer - Govt of India</a></li>
+                            <li><a href="#" target="_blank">Cybersecurity Specialist - Ministry of Defence</a></li>
+                            <li><a href="#" target="_blank">Data Analyst - Central Govt</a></li>
+                            <li><a href="#" target="_blank">IT Support Officer - State Govt</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>  -->
+            </div>
+        </div>
+        </div>
+    </section>
+    <footer class="bg-dark text-light pt-4 mt-auto" style=" height: auto;">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+                    <h5>About Us</h5>
+                    <p class="text-muted">
+                        We provide high quality services for data science and analytics.
+                    </p>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-light">Home</a></li>
+                        <li><a href="#" class="text-decoration-none text-light">Services</a></li>
+                        <li><a href="#" class="text-decoration-none text-light">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h5>Contact</h5>
+                    <p class="mb-1">Email: info@example.com</p>
+                    <p>Phone: +91 98765 43210</p>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <div class="text-center pb-3">
+                © 2026 Skill2Job | All Rights Reserved
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

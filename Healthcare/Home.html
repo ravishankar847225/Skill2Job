@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill2Job | Healthcare Jobs</title>
+
+    <!-- Bootstrap -->
+    <link href="../bootstrap-5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <script src="../bootstrap-5.3.0/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        body {
+            background-color: #f5f7fb;
+        }
+
+        .sidebar {
+            background: #fff;
+            border-radius: 12px;
+            min-height: 500px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        .job-card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+
+        .job-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .job-title {
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .company {
+            color: #6c757d;
+            font-size: 14px;
+        }
+
+        footer {
+            background: #6c757d;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+  <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="home.html">Skill2Job</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="../Home/home.html">Home</a></li>
+
+                        <li class="nav-item-dropdown" style="position: relative;">
+                            <a class="nav-link dropdown-toggle" href="#" id="jobsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Jobs</a>
+                            <ul class="dropdown-menu" aria-labelledby="jobsDropdown">
+                                <li><a class="dropdown-item" href="../IT/IT.html">Information Technology</a></li>
+                                <li><a class="dropdown-item" href="../project/marketting.html">Marketing</a></li>
+                                <li><a class="dropdown-item" href="../projectcom/main.html">UI/UX</a></li>
+                                <li><a class="dropdown-item" href="../Healthcare/Home.html">Health Care</a></li>
+                                <li><a class="dropdown-item" href="../datascienceJob/datascienceJobhome.html">Data
+                                        Sciences</a></li>
+
+                            </ul>
+                        </li>
+
+                        <ul class="navbar-nav ms-auto">
+
+                            <li class="nav-item-dropdown" style="position: relative;">
+                                <a class="nav-link dropdown-toggle" href="#" id="jobsDropdown" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">Companies</a>
+                                <ul class="dropdown-menu" aria-labelledby="jobsDropdown">
+                                    <li><a class="dropdown-item" href="#">TCS</a></li>
+                                    <li><a class="dropdown-item" href="#">Wipro</a></li>
+                                    <li><a class="dropdown-item" href="#">Flipkart</a></li>
+                                    <li><a class="dropdown-item" href="#">Zomato</a></li>
+                                    <li><a class="dropdown-item" href="#">Blinkit</a></li>
+
+                                </ul>
+
+
+                                <!-- <li class="nav-item"><a class="nav-link" href="#">Companies</a></li> -->
+                            <li class="nav-item"><a class="nav-link" href="#">Employeer</a></li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="../IT/register.html">Register</a>
+
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">
+                                    Sign In
+                                </a>
+                            </li>
+                        </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <div class="modal fade" id="loginModal">
+            <div class="modal-dialog">
+                <div class="modal-content">
+
+                    <div class="modal-header">
+                        <h5 class="modal-title">Sign In</h5>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <form>
+                            <div class="mb-3">
+                                <label>Email</label>
+                                <input type="email" class="form-control" placeholder="Enter Email">
+                            </div>
+
+                            <div class="mb-3">
+                                <label>Password</label>
+                                <input type="password" class="form-control" placeholder="Enter Password">
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100">Login</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+<!-- image  -->
+<img src="./healthcare.jpg" alt="Healthcare" class="img-fluid w-100" style="max-height: 300px; object-fit: cover;">
+<!-- Page Heading -->
+<div class="container text-center mt-4">
+    <h2 class="fw-bold">Healthcare Jobs</h2>
+    <p class="text-muted">
+        Explore verified medical and healthcare opportunities.
+    </p>
+</div>
+
+<!-- Main Content -->
+<div class="container mt-4">
+    <div class="row">
+
+        <!-- LEFT SIDEBAR -->
+        <div class="col-md-3">
+            <div class="sidebar p-3">
+
+                <h5 class="fw-bold mb-3">All Filters</h5>
+                <hr>
+
+                <form>
+                    <!-- Work Mode -->
+                    <label class="fw-bold">Work mode</label><br>
+                    <input type="checkbox"> Work from office<br>
+                    <input type="checkbox"> Hybrid<br>
+                    <input type="checkbox"> Remote<br>
+                    <hr>
+
+                    <!-- Experience -->
+                    <label class="fw-bold">Experience</label><br>
+                    <input type="range" min="0" max="30" class="w-100">
+                    <hr>
+
+                    <!-- Salary -->
+                    <label class="fw-bold">Salary</label><br>
+                    <input type="checkbox"> 0–3 Lakhs<br>
+                    <input type="checkbox"> 3–6 Lakhs<br>
+                    <input type="checkbox"> 6–10 Lakhs<br>
+                    <input type="checkbox"> 10–15 Lakhs<br>
+                    <input type="checkbox"> 15+ Lakhs<br>
+
+                    <input type="button  " value="Apply" class="btn btn-dark btn-sm" onclick="applyApply()">
+
+
+                    <hr>
+
+                    <!-- Education (Healthcare) -->
+                    <label class="fw-bold">Education</label><br>
+                    <input type="checkbox"> Diploma (ANM / GNM / DMLT)<br>
+                    <input type="checkbox"> B.Sc (Nursing / MLT / Allied Health)<br>
+                    <input type="checkbox"> MBBS<br>
+                    <input type="checkbox"> MD / MS / DNB<br>
+                    <input type="checkbox"> B.Pharm / D.Pharm<br>
+                    <input type="checkbox"> MBA / MHA (Hospital Administration)<br>
+
+                    <input type="button  " value="Apply" class="btn btn-dark btn-sm" onclick="applyApply()">
+
+
+                    <hr>
+
+                    <!-- Posted By (Healthcare) -->
+                    <label class="fw-bold">Posted by</label><br>
+                    <input type="checkbox"> Hospital / Clinic<br>
+                    <input type="checkbox"> Diagnostic Lab<br>
+                    <input type="checkbox"> Healthcare Company<br>
+                    <input type="checkbox"> Recruitment Agency<br>
+
+                    <input type="button  " value="Apply" class="btn btn-dark btn-sm" onclick="applyApply()">
+
+
+                    <hr>
+
+
+                    <!-- Location -->
+                    <label class="fw-bold">Location</label><br>
+                    <input type="checkbox"> Delhi / NCR<br>
+                    <input type="checkbox"> Bengaluru<br>
+                    <input type="checkbox"> Mumbai<br>
+                    <input type="checkbox"> Patna<br>
+                    <input type="checkbox"> Kolkata<br>
+                    <input type="button  " value="Apply" class="btn btn-dark btn-sm" onclick="applyApply()">
+
+                </form>
+
+            </div>
+        </div>
+
+        <!-- RIGHT JOB LISTINGS -->
+        <div class="col-md-9">
+
+            <div class="job-card d-flex justify-content-between align-items-center">
+                <div class="job-title">Staff Nurse</div>
+                <a href="./staffnurse.html" class="btn btn-outline-primary btn-sm">View</a>
+            </div>
+
+            <div class="job-card d-flex justify-content-between align-items-center">
+                <div class="job-title">Lab Technician</div>
+                <a href="./lab Technicion.html" class="btn btn-outline-primary btn-sm">View</a>
+            </div>
+
+            <div class="job-card d-flex justify-content-between align-items-center">
+                <div class="job-title">Hospital Administrator</div>
+                <a href="#" class="btn btn-outline-primary btn-sm">View</a>
+            </div>
+
+            <div class="job-card d-flex justify-content-between align-items-center">
+                <div class="job-title">Doctor</div>
+                <a href="./doctors.html" class="btn btn-outline-primary btn-sm">View</a>
+            </div>
+
+            <a href="#" class="d-block mt-2">View All Jobs</a>
+
+            <!-- Top Hospitals -->
+            <div class="mt-5">
+                <h4 class="fw-bold text-center mb-4">Top hospitals hiring now</h4>
+
+                <div class="row g-3 justify-content-center">
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="company-card text-center p-3">
+                            <img src="./Apollo_Hospitals_Logo.png" class="img-fluid mb-2">
+                            <p class="fw-semibold mb-0">Apollo Hospitals</p>
+                            <small class="text-muted">320+ openings</small>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="company-card text-center p-3">
+                            <img src="./aiims.jpg" class="img-fluid mb-2">
+                            <p class="fw-semibold mb-0">AIIMS</p>
+                            <small class="text-muted">180+ openings</small>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="company-card text-center p-3">
+                            <img src="./Fortis Healthcare.png" class="img-fluid mb-2">
+                            <p class="fw-semibold mb-0">Fortis Healthcare</p>
+                            <small class="text-muted">210+ openings</small>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="company-card text-center p-3">
+                            <img src="./manipal.jpg" class="img-fluid mb-2">
+                            <p class="fw-semibold mb-0">Manipal Hospitals</p>
+                            <small class="text-muted">150+ openings</small>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="company-card text-center p-3">
+                            <img src="./maxhealthcaare.jpg" class="img-fluid mb-2">
+                            <p class="fw-semibold mb-0">Max Healthcare</p>
+                            <small class="text-muted">190+ openings</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+                    <div class="card border-0 shadow-sm p-4 text-center">
+                    <h5 class="fw-bold mb-3">Hiring Highlights</h5>
+
+                    <div class="row g-3">
+                        <div class="col-6 col-md-3 stat-box">
+                        <h3 class="fw-bold text-primary">500+</h3>
+                        <p class="text-muted mb-0">Active Jobs</p>
+                        </div>
+
+                        <div class="col-6 col-md-3 stat-box">
+                        <h3 class="fw-bold text-primary">120+</h3>
+                        <p class="text-muted mb-0">Verified Hospitals</p>
+                        </div>
+
+                        <div class="col-6 col-md-3 stat-box">
+                        <h3 class="fw-bold text-primary">30+</h3>
+                        <p class="text-muted mb-0">Cities Covered</p>
+                        </div>
+
+                        <div class="col-6 col-md-3 stat-box">
+                        <h3 class="fw-bold text-primary">Daily</h3>
+                        <p class="text-muted mb-0">New Openings</p>
+                        </div>
+                    </div>
+                    </div>
+
+
+        </div>
+    </div>
+</div>
+
+           <footer class="bg-dark text-light pt-4 mt-auto" style=" height: auto;">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+                    <h5>About Us</h5>
+                    <p class="text-muted">
+                        We provide high quality services for data science and analytics.
+                    </p>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-light">Home</a></li>
+                        <li><a href="#" class="text-decoration-none text-light">Services</a></li>
+                        <li><a href="#" class="text-decoration-none text-light">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h5>Contact</h5>
+                    <p class="mb-1">Email: info@example.com</p>
+                    <p>Phone: +91 98765 43210</p>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <div class="text-center pb-3">
+                &copy; 2026 Skill2Job | All Rights Reserved
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Staff Nurse – Skill2Job</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="./Bootstrap/bootstrap-5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <script src="./Bootstrap/bootstrap-5.3.0/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    body {
+      background-color: #f5f7fb;
+    }
+
+    /* Sidebar */
+    .filter-box {
+      background: #fff;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+      font-size: 14px;
+    }
+
+    /* Job Card */
+    .job-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 6px 22px rgba(0,0,0,0.06);
+    }
+
+    .job-title {
+      font-weight: 600;
+      font-size: 20px;
+    }
+
+    .company {
+      color: #6c757d;
+      font-size: 14px;
+    }
+
+    .job-meta span {
+      margin-right: 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Right Panel */
+    .featured-box {
+      background: #fff;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+
+        html, body {
+    height: 100%;
+    margin: 0;
+  }
+
+    body {
+    display: flex;
+    flex-direction: column;
+    }
+
+
+  }
+  </style>
+</head>
+
+<body>
+
+<main class="flex-grow-1">
+
+<header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="home.html">Skill2Job</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="../Home/home.html">Home</a></li>
+
+                        <li class="nav-item-dropdown" style="position: relative;">
+                            <a class="nav-link dropdown-toggle" href="#" id="jobsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Jobs</a>
+                            <ul class="dropdown-menu" aria-labelledby="jobsDropdown">
+                                <li><a class="dropdown-item" href="#">Information Technology</a></li>
+                                <li><a class="dropdown-item" href="#">Marketing</a></li>
+                                <li><a class="dropdown-item" href="#">UI/UX</a></li>
+                                <li><a class="dropdown-item" href="#">Finance</a></li>
+                                <li><a class="dropdown-item" href="#">Healthcare</a></li>
+                                <li><a class="dropdown-item" href="../datascienceJob/datascienceJobhome.html">Data
+                                        Sciences</a></li>
+
+                            </ul>
+                        </li>
+
+                        <ul class="navbar-nav ms-auto">
+
+                            <li class="nav-item-dropdown" style="position: relative;">
+                                <a class="nav-link dropdown-toggle" href="#" id="jobsDropdown" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">Companies</a>
+                                <ul class="dropdown-menu" aria-labelledby="jobsDropdown">
+                                    <li><a class="dropdown-item" href="#">TCS</a></li>
+                                    <li><a class="dropdown-item" href="#">Wipro</a></li>
+                                    <li><a class="dropdown-item" href="#">Flipkart</a></li>
+                                    <li><a class="dropdown-item" href="#">Zomato</a></li>
+                                    <li><a class="dropdown-item" href="#">Blinkit</a></li>
+
+                                </ul>
+
+
+                                <!-- <li class="nav-item"><a class="nav-link" href="#">Companies</a></li> -->
+                            <li class="nav-item"><a class="nav-link" href="#">Employeer</a></li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="register.html">Register</a>
+
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">
+                                    Sign In
+                                </a>
+                            </li>
+                        </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <div class="modal fade" id="loginModal">
+            <div class="modal-dialog">
+                <div class="modal-content">
+
+                    <div class="modal-header">
+                        <h5 class="modal-title">Sign In</h5>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <form>
+                            <div class="mb-3">
+                                <label>Email</label>
+                                <input type="email" class="form-control" placeholder="Enter Email">
+                            </div>
+
+                            <div class="mb-3">
+                                <label>Password</label>
+                                <input type="password" class="form-control" placeholder="Enter Password">
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100">Login</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+      <!-- image -->
+       <div class="container my-4">
+        <img src="./nurse.jpg" alt="Staff Nurse" class="img-fluid w-100" style="max-height: 300px; object-fit: cover;">
+       </div>
+<div class="container my-4">
+  <div class="row">
+
+    <!-- LEFT FILTERS -->
+    <div class="col-md-3">
+                <div class="filter-placeholder">
+                    <div class="row text-black p-3">
+                            <div class="h-100">
+                                <h2>All Filter</h2>
+                                <hr>
+
+                                <form action="">
+                                    <label for=""><b>Work mode</b></label> <br> <br>
+                                    <input type="checkbox"> Work from office <br>
+                                    <input type="checkbox"> Hybrid <br>
+                                    <input type="checkbox"> Remote <br>
+                                    <hr>
+
+                                    <label for=""><b>Experience</b></label> <br> <br>
+                                    <input type="range" min="0" max="30">
+                                    <hr>
+
+                                    <label for=""><b>Salary</b></label> <br> <br>
+                                    <input type="checkbox"> 0-3 Lakhs <br>
+                                    <input type="checkbox"> 3-6 Lakhs <br>
+                                    <input type="checkbox"> 6-10 Lakhs <br>
+                                    <input type="checkbox"> 10-15 Lakhs <br>
+                                    <input type="checkbox"> 15+ Lakhs <br>
+                                    <br>
+                                    <input type="button  " value="Apply" class="btn btn-dark btn-sm" onclick="applyApply()">
+
+                                    <hr>
+
+                                    <!-- Education (Healthcare) -->
+                                    <label class="fw-bold">Education</label><br>
+                                    <input type="checkbox"> Diploma (ANM / GNM / DMLT)<br>
+                                    <input type="checkbox"> B.Sc (Nursing / MLT / Allied Health)<br>
+                                    <input type="checkbox"> MBBS<br>
+                                    <input type="checkbox"> MD / MS / DNB<br>
+                                    <input type="checkbox"> B.Pharm / D.Pharm<br>
+                                    <input type="checkbox"> MBA / MHA (Hospital Administration)<br>
+
+                                    <input type="button  " value="Apply" class="btn btn-dark btn-sm" onclick="applyApply()">
+                                    <hr>
+
+                                     <!-- Posted By (Healthcare) -->
+                                      <label class="fw-bold">Posted by</label><br>
+                                      <input type="checkbox"> Hospital / Clinic<br>
+                                      <input type="checkbox"> Diagnostic Lab<br>
+                                      <input type="checkbox"> Healthcare Company<br>
+                                      <input type="checkbox"> Recruitment Agency<br>
+
+                                      <input type="button  " value="Apply" class="btn btn-dark btn-sm" onclick="applyApply()">
+
+
+                                    <hr>
+
+                                    <label for=""><b>Location</b></label><br><br>
+                                    <input type="checkbox">C Delhi / NCR <br>
+                                    <input type="checkbox"> Bengaluru <br>
+                                    <input type="checkbox"> Mumbai <br>
+                                    <input type="checkbox"> Patna <br>
+                                    <input type="checkbox"> Kolakata <br>
+                                    <br>
+                                    <input type="button" value="Apply"  class="btn btn-dark btn-sm" onclick="applyLocation()">
+
+
+
+                                </form>
+                            </div>
+
+                        
+                    </div>
+                </div>
+            </div>
+
+   <!-- CENTER JOB DETAILS -->
+<div class="col-md-6">
+
+  <!-- Job Card 1 -->
+  <div class="job-card mb-4">
+    <h4 class="job-title">Staff Nurse</h4>
+    <p class="company">Apollo Hospitals · Patna</p>
+
+    <div class="job-meta mb-3">
+      <span>🕒 0–2 Years</span>
+      <span>📍 Patna</span>
+      <span>🗓 1 day ago</span>
+    </div>
+
+    <hr>
+
+    <p><strong>Qualification:</strong> GNM / B.Sc Nursing</p>
+
+    <p><strong>Job Description:</strong></p>
+    <ul>
+      <li>Provide direct patient care</li>
+      <li>Administer medications</li>
+      <li>Monitor patient vitals</li>
+      <li>Assist doctors during treatment</li>
+    </ul>
+
+    <button class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#applyModal"
+        data-job="Lab Technician – Apollo Diagnostics">
+  Apply Now
+</button>
+  </div>
+
+  <!-- Job Card 2 -->
+  <div class="job-card mb-4">
+    <h4 class="job-title">ICU Nurse</h4>
+    <p class="company">City Hospital · Patna</p>
+
+    <div class="job-meta mb-3">
+      <span>🕒 1–3 Years</span>
+      <span>📍 Patna</span>
+      <span>🗓 2 days ago</span>
+    </div>
+
+    <hr>
+
+    <p><strong>Qualification:</strong> GNM / B.Sc Nursing</p>
+
+    <ul>
+      <li>ICU patient monitoring</li>
+      <li>Ventilator handling</li>
+      <li>Critical care support</li>
+    </ul>
+
+    <button class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#applyModal"
+        data-job="Lab Technician – Apollo Diagnostics">
+  Apply Now
+</button>
+  </div>
+
+  <!-- Job Card 3 -->
+  <div class="job-card">
+    <h4 class="job-title">Ward Nurse</h4>
+    <p class="company">Max Healthcare · Gaya</p>
+
+    <div class="job-meta mb-3">
+      <span>🕒 0–2 Years</span>
+      <span>📍 Gaya</span>
+      <span>🗓 1 week ago</span>
+    </div>
+
+    <hr>
+
+    <p><strong>Qualification:</strong> GNM / B.Sc Nursing</p>
+
+    <ul>
+      <li>Ward patient care</li>
+      <li>Medication administration</li>
+      <li>Daily rounds support</li>
+    </ul>
+    <button class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#applyModal"
+        data-job="Lab Technician – Apollo Diagnostics">
+  Apply Now
+</button>
+  </div>
+
+</div>
+
+    <div class="col-md-3">
+
+  <!-- Featured Hospitals -->
+  <div class="featured-box mb-4">
+    <h6 class="fw-bold">Featured Hospitals</h6>
+    <ul class="list-unstyled mt-3">
+      <li>✔ Apollo Hospitals</li>
+      <li>✔ Fortis Healthcare</li>
+      <li>✔ AIIMS</li>
+      <li>✔ Max Healthcare</li>
+    </ul>
+    <a href="#" class="btn btn-link p-0">View all hospitals</a>
+  </div>
+
+  <!-- Similar Jobs (JUST BELOW) -->
+  <div class="featured-box">
+    <h6 class="fw-bold">Similar Jobs</h6>
+
+    <ul class="list-unstyled mt-3">
+      <li class="mb-3">
+        <strong>ICU Nurse</strong><br>
+        <small class="text-muted">Fortis Healthcare · Patna</small><br>
+        <small class="text-muted">1–3 yrs · Full-time</small>
+      </li>
+
+      <li class="mb-3">
+        <strong>Ward Nurse</strong><br>
+        <small class="text-muted">Apollo Hospitals · Gaya</small><br>
+        <small class="text-muted">0–2 yrs · Day shift</small>
+      </li>
+
+      <li class="mb-3">
+        <strong>OT Nurse</strong><br>
+        <small class="text-muted">Max Healthcare · Ranchi</small><br>
+        <small class="text-muted">2–4 yrs · Rotational</small>
+      </li>
+    </ul>
+
+    <a href="#" class="btn btn-link p-0">
+      View more similar jobs →
+    </a>
+  </div>
+</div>
+
+
+  <!-- Apply Modal -->
+    <div class="modal fade" id="applyModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="applyModalLabel">Apply for Job</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="number" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="number" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="city" class="form-label">City</label>
+                            <input type="text" class="form-control" id="city" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="experience" class="form-label">Experience (in years)</label>
+                            <input type="number" class="form-control" id="experience" min="0" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="resume" class="form-label">Resume</label>
+                            <input type="file" class="form-control" id="resume" accept=".pdf,.doc,.docx" required>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="declaration" required>
+                            <label class="form-check-label" for="declaration">I declare that the information provided is true and accurate.</label>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Submit Application</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+      <footer class="bg-dark text-light pt-4 mt-auto">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+                    <h5>About Us</h5>
+                    <p class="text-muted">
+                        We provide high quality services for data science and analytics.
+                    </p>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-light">Home</a></li>
+                        <li><a href="#" class="text-decoration-none text-light">Services</a></li>
+                        <li><a href="#" class="text-decoration-none text-light">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h5>Contact</h5>
+                    <p class="mb-1">Email: info@example.com</p>
+                    <p>Phone: +91 98765 43210</p>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <div class="text-center pb-3">
+                © 2026 Skill2Job | All Rights Reserved
+            </div>
+        </div>
+    </footer>
+         
+</body>
+</html>

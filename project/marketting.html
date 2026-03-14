@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>marketing jobs</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <script src="../bootstrap-5.3.0/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #f4f6f9;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #1b74e4;
+        }
+
+        .job-card {
+            border-radius: 10px;
+        }
+
+        .company {
+            color: gray;
+        }
+
+        .job-info span {
+            margin-right: 15px;
+            color: #555;
+        }
+    </style>
+
+<body>
+    <!-- Navbar -->
+    <!-- <nav class="navbar navbar-expand-lg bg-white shadow-sm px-4">
+        <a class="navbar-brand logo" href="../">marketing jobs</a>
+
+    </nav> -->
+     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">Skill2Job</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="../Home/home.html">Home</a></li>
+                        <li class="nav-item-dropdown" style="position: relative;">
+                            <a class="nav-link dropdown-toggle" href="#" id="jobsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Jobs</a>
+                            <ul class="dropdown-menu" aria-labelledby="jobsDropdown">
+                                <li><a class="dropdown-item" href="../IT/IT.html">Information Technology</a></li>
+                                <li><a class="dropdown-item" href="./marketting.html">Marketing</a></li>
+                                <li><a class="dropdown-item" href="../projectcom/main.html">UI/UX</a></li>
+                                <li><a class="dropdown-item" href="../Healthcare/Home.html">Health Care</a></li>
+                                <li><a class="dropdown-item" href="../datascienceJob/datascienceJobhome.html">Data Sciences</a></li>
+
+                            </ul>
+                        </li>
+
+                        <ul class="navbar-nav ms-auto">
+
+                            <li class="nav-item-dropdown" style="position: relative;">
+                                <a class="nav-link dropdown-toggle" href="#" id="jobsDropdown" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">Companies</a>
+                                <ul class="dropdown-menu" aria-labelledby="jobsDropdown">
+                                    <li><a class="dropdown-item" href="#">TCS</a></li>
+                                    <li><a class="dropdown-item" href="#">Wipro</a></li>
+                                    <li><a class="dropdown-item" href="#">Flipkart</a></li>
+                                    <li><a class="dropdown-item" href="#">Zomato</a></li>
+                                    <li><a class="dropdown-item" href="#">Blinkit</a></li>
+
+                                </ul>
+
+
+                                <!-- <li class="nav-item"><a class="nav-link" href="#">Companies</a></li> -->
+                            <li class="nav-item"><a class="nav-link" href="#">Employeer</a></li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="../IT/register.html">Register</a>
+
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">
+                                    Sign In
+                                </a>
+                            </li>
+                        </ul>
+                </div>
+            </div>
+        </nav>
+
+
+
+
+    <!--<div class="col-md-3">
+                <div class="filter-placeholder">
+                    <div class="row text-black p-3">
+                            <div class="h-100">
+                                <h2>All Filter</h2>
+                                <hr>
+
+                                <form action="">
+                                    <label for=""><b>Work mode</b></label> <br> <br>
+                                    <input type="checkbox"> Work from office <br>
+                                    <input type="checkbox"> Hybrid <br>
+                                    <input type="checkbox"> Remote <br>
+                                    <hr>
+
+                                    <label for=""><b>Experience</b></label> <br> <br>
+                                    <input type="range" min="0" max="30">
+                                    <hr>
+
+                                    <label for=""><b>Salary</b></label> <br> <br>
+                                    <input type="checkbox"> 0-3 Lakhs <br>
+                                    <input type="checkbox"> 3-6 Lakhs <br>
+                                    <input type="checkbox"> 6-10 Lakhs <br>
+                                    <input type="checkbox"> 10-15 Lakhs <br>
+                                    <input type="checkbox"> 15+ Lakhs <br>
+                                    <br>
+                                    <input type="button" value="Apply" onclick="applyApply()">
+
+                                    <hr>
+
+                                    <label for=""><b>Education</b></label> <br> <br>
+
+                                    <input type="checkbox"> Any Postgraduate <br>
+                                    <input type="checkbox"> MBA/PGDM <br>
+                                    <input type="checkbox"> Any Graduate <br>
+                                    <input type="checkbox"> B.Tech/B.E <br>
+                                    <input type="checkbox"> CA <br>
+
+                                    <input type="button" value="Apply" onclick="applyEducation()">
+
+
+                                    <hr>
+
+                                    <label for=""><b>Posted by</b></label> <br> <br>
+                                    <input type="checkbox"> Company Jobs <br>
+                                    <input type="checkbox"> Consultant Jobs <br>
+                                    <br>
+                                    <input type="button" value="Apply" onclick="applyPostedby()">
+
+                                    <hr>
+
+                                    <label for=""><b>Location</b></label><br><br>
+                                    <input type="checkbox">C Delhi / NCR <br>
+                                    <input type="checkbox"> Bengaluru <br>
+                                    <input type="checkbox"> Mumbai <br>
+                                    <input type="checkbox"> Patna <br>
+                                    <input type="checkbox"> Kolakata <br>
+                                    <br>
+                                    <input type="button" value="Apply" onclick="applyLocation()">
+
+
+
+                                </form>
+                            </div>
+
+                        
+                    </div>
+                </div>
+            </div>-->
+
+
+
+
+
+
+
+
+    <div class="container my-4">
+        <div class="row">
+
+            <!-- Left Job Card -->
+            <div class="col-md-8">
+                <div class="card shadow-sm p-4 mb-4">
+                    <div class="card job-card p-4 mb-4">
+                        <div class="col-md-8">
+                            <div class="d-flex justify-content-between">
+                                <div>
+                                    <h4 class="fw-bold">front office Executive</h4>
+                                    <p class="text-muted mb-1">
+                                        For Hospital and Research Center(FHRC) ⭐ 4.0 | 38 Reviews
+                                    </p>
+                                </div>
+                            </div>
+                            <a href="./jobs.html" target="_self" style="text-decoration: none; color:inherit">
+                                <img src="../project/vimage.jpg" width="50px" height="50px">
+                                <div class="d-flex  my-3 text-muted">
+                                    <span>🕒 3 - 4 years</span>
+                                    <span>💰 Not Disclosed</span>
+                                    <span>📍 Patna</span>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </a>
+    <!-- Left Job Card -->
+    <div class="container my-4">
+        <div class="row">
+
+            <div class="col-md-8">
+                <div class="card shadow-sm p-4 mb-4">
+                    <div class="card job-card p-4 mb-4">
+                        <a href="./jobs2.html" target="_self" style="text-decoration: none; color:inherit">
+                            <h4 class="fw-bold">Branding and Marketing Executive !!</h4>
+                            <p class="mb-1 text-muted">Echoboom
+                                <span class="rating">★ 3.7</span> (404 Reviews)
+                            </p>
+
+                            <img src="./E.jpg" width="50px" height="50px">
+                            <div class="job-info mb-3">
+                                <span>⏳ 0 - 2 years</span>
+                                <span>💰 2-3.5 Lacs P.A</span>
+                                <span>📍 Mumbai(All Area)</span>
+                            </div>
+
+                            <p class="text-muted">
+                                Posted: 2 days ago | Openings: 2 |Applicants: 10
+                            </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    </a>
+
+
+
+    <div class="container my-4">
+        <div class="row">
+            <div class="col-md-8">
+                <div class="card shadow-sm p-4 mb-4">
+                    <div class="card job-card p-4 mb-4">
+                        <!-- Job Details -->
+                        <div class="col-md-8">
+                            <h5 class="fw-bold mb-1">Executive – Marketing</h5>
+                            <p class="mb-1">
+                                <strong>Arvind Limited</strong>
+                                <span class="rating">★ 4.0</span>
+                                <small class="text-muted">| 840 Reviews</small>
+                            </p>
+                            <a href="./jobs3.html" target="_self" style="text-decoration: none; color:inherit">
+                                <img src="./AR.jpg" width="50px" height="50px">
+
+                                <div class="job-info my-2">
+                                    <span>👜 0 - 1 years</span>
+                                    <span>₹ 1.5 - 4 Lacs P.A.</span>
+                                </div>
+
+                                <div class="job-info mb-2">
+                                    <span>📍 Ahmedabad (Santej)</span>
+                                </div>
+
+                                <small class="text-muted">
+                                    Posted: 1 week ago | Openings: 1 | Applicants: 100+
+                                </small>
+                        </div>
+                        <br>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container my-4">
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="card shadow-sm p-3 mb-2">
+                        <div class="card job-card p-3 mb-2">
+
+                            <div class="col-md-8">
+                                <h5 class="fw-bold mb-1">Brand Manager</h5>
+
+                                <p class="mb-2">
+                                    <strong>Raisoni Education</strong>
+                                    <span class="rating ms-2">★ 3.7</span>
+                                    <small class="text-muted ms-1">70,912 Reviews</small>
+                                </p>
+                                <a href="./jobs4.html" target="_self" style="text-decoration: none; color:inherit">
+                                    <img src="../project/Rimage.jpg" width="50px" height="50px">
+                                    <div class="job-meta mb-2">
+                                        <span>👜 10 - 20 years</span>
+                                        <span>₹ 15 - 30 Lacs P.A.</span>
+                                    </div>
+
+                                    <div class="job-meta mb-3">
+                                        <span>📍 Nagpur</span>
+                                    </div>
+
+                                    <small class="text-muted">
+                                        Posted: 1 day ago | Openings: 1 | Applicants: 50+
+                                    </small>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="container my-4">
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="card shadow-sm p-3 mb-2">
+                        <div class="card job-card p-3 mb-2">
+                            <!-- Job Details -->
+                            <div class="col-md-8">
+                                <div class="logo me-1">BP</div>
+                                <div class="urgent">we are urgently hiring</div>
+                                <div class="company-name">Bhargava pytholab<small>95 Reviews</small></div>
+                                <span class="rating">★ 4.0</span>
+                                <small class="text-muted">| 840 Reviews</small>
+                                <div class="job-info my-2">
+                                    <span>👜 1-3 years</span>
+                                    <span>₹ 3 - 3.5Lacs P.A.</span>
+                                </div>
+
+                                <div class="job-info mb-2">
+                                    <span>📍 Noida</span>
+                                </div>
+                                <p class="text-muted mb-2">manage end-to-end operations for amazon india,
+                                    amazon global marketplace...</p>
+
+                            </div>
+                            <a href="./jobs5.html" target="_self" style="text-decoration: none; color:inherit">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </a>
+
+
+        <footer class="bg-dark text-light pt-4 mt-auto" style=" height: auto;">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-md-4 mb-3">
+                        <h5>About Us</h5>
+                        <p class="text-muted">
+                            We provide high quality services for data science and analytics.
+                        </p>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <h5>Quick Links</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-decoration-none text-light">Home</a></li>
+                            <li><a href="#" class="text-decoration-none text-light">Services</a></li>
+                            <li><a href="#" class="text-decoration-none text-light">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <h5>Contact</h5>
+                        <p class="mb-1">Email: info@example.com</p>
+                        <p>Phone: +91 98765 43210</p>
+                    </div>
+
+                </div>
+
+                <hr class="border-secondary">
+
+                <div class="text-center pb-3">
+                    © 2026 Skill2Job | All Rights Reserved
+                </div>
+            </div>
+        </footer>
+    </body>
+
+</html>

@@ -1,0 +1,136 @@
+body {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    margin: 0;
+}
+
+.main-content {
+    margin-left: 20px;
+}
+
+.job-header {
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.company-details {
+    margin-top: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+div a{
+    text-decoration: none;
+}
+
+.company-details h4, .company-details h5 {
+    color: #4a148c;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.job-detail {
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.job-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+.company-name {
+    font-size: 18px;
+    color: #6c757d;
+    margin-bottom: 5px;
+}
+
+.rating {
+    color: #ffc107;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.reviews {
+    color: #6c757d;
+    font-size: 14px;
+    margin-left: 2px;
+}
+
+.experience, .location {
+    font-size: 14px;
+    color: #495057;
+    margin: 5px 0;
+}
+
+.posted-time {
+    font-size: 12px;
+    color: #6c757d;
+    text-align: right;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.description h4 {
+    color: #343a40;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.description p, .description ul {
+    font-size: 14px;
+    color: #343a40;
+    line-height: 1.6;
+}
+
+.description ul {
+    padding-left: 20px;
+}
+
+.tags {
+    margin-top: 20px;
+}
+
+.tags span {
+    font-size: 12px;
+    background-color: #f9fbfc;
+    color: #121212;
+    padding: 8px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.tags span:hover {
+    background-color: #919e99;
+}
+
+.bottom-buttons {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-size: 14px;
+    color: #495057;
+    z-index: 1000;
+}

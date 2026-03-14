@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.0/css/bootstrap.min.css">
+    <script src="../bootstrap-5.3.0/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            background-color: whitesmoke;
+        }
+
+        input[type="text"] {
+            border-radius: 10px;
+            height: 40px;
+            width: 100%;
+        }
+
+        input[type="email"] {
+            border-radius: 10px;
+            height: 40px;
+            width: 100%;
+        }
+
+        input[type="password"] {
+            border-radius: 10px;
+            height: 40px;
+            width: 100%;
+        }
+
+        input[type="tel"] {
+            border-radius: 10px;
+            height: 40px;
+            width: 100%;
+        }
+
+        .card {
+            /* margin-left: 20px; */
+            padding-left: 20px;
+
+        }
+
+        img {
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <div class="container">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4  my-5">
+                        <div class="h-100">
+                            <div class="card">
+                                <img src="../Home/image/registerimg.png" alt="" height="200px" width="200px">
+                                <h4>On registering, you can</h4>
+                                <ul>
+                                    <li>Build your profile and let recuiters find you</li>
+                                    <li>Get job postings delivered right to your email</li>
+                                    <li>Find a job and grow your career</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-7 bg-white my-5" style="height: 800px;">
+                        <div class="h-100">
+                            <h3 style="padding-top: 20px;">Create your Skill2Job profile</h3>
+                            <br>
+                            <br>
+                            <form id="registerform">
+                                <label for="name">Full Name <sup>*</sup></label><br>
+                                <input type="text" id="name" class="inputField" placeholder="What is your name?">
+                                <p class="error" id="nameError"></p>
+                                <br>
+                                <br>
+                                <label for="email">Email ID <sup>*</sup></label><br>
+                                <input type="email" id="email" class="inputField" placeholder="Tell us your Email ID">
+                                <p class="error" id="emailError"></p>
+                                <br>
+                                <br>
+                                <label for="password">Password <sup>*</sup></label><br>
+                                <input type="password" id="password" min="6" class="inputField"
+                                    placeholder="(Minimum 6 characters)">
+                                <p class="error" id="passError"></p>
+                                <br>
+                                <br>
+                                <label for="tel">Mobile number <sup>*</sup></label><br>
+                                <input type="tel" maxlength="14" value="+91 " id="tel" class="inputField">
+                                <p class="error" id="telError"></p>
+                                <br>
+                                <br>
+                                <label for="btn">Work status <sup>*</sup></sup></label><br>
+                                <input type="button" value="I'm experienced" class="inputField">
+                                <input type="button" value="I'm a fresher" class="inputField">
+                                <p class="error" id="workError"></p>
+                                <br>
+                                <br>
+                                <label for="resume">Resume <sup>*</sup></label><br>
+                                <input type="file" value="Resume" id="resume" required>
+                                <p class="error" id="rsmError"></p>
+                                <br><br>
+                                <p>By clicking Register, you agree to the <a href="#">Terms and Condition & Privacy
+                                        Policy</a> of Skill2Job.com</p>
+                                <br>
+
+                                <!-- <input type="button" value="Register" formnovalidate formaction="./register" formtarget="_blank"> -->
+                                <input type="image" id="registerBtn" src="../Home/image/button.jpeg" width="120px"
+                                    formnovalidate formaction="./register" formtarget="_blank">
+
+
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-md-1"></div>
+                </div>
+            </div>
+
+
+        </div>
+
+    </section>
+    <script>
+        let nameInput = document.getElementById("name")
+        let emailInput = document.getElementById("email")
+        let passwordInput = document.getElementById("password")
+        let mobileInput = document.getElementById("tel")
+        let resumeInput = document.getElementById("resume")
+        let form = document.querySelector("#registerform")
+        let allInputs = document.querySelectorAll(".inputField")
+
+        let registerBtn = document.getElementById("registerBtn")
+
+        let errorInput = document.getElementsByClassName("error") //classname
+
+        let inputs = document.getElementsByTagName("input") //tagname
+
+        let workStatus = "";
+        let expBtn = document.querySelector('input[value="I\'m experienced"]')
+        let freshBtn = document.querySelector('input[value="I\'m a fresher"]')
+
+// //events
+// allInputs.forEach(input =>{
+//     input.addEventListener("focus",()=>{
+//         input.style.backgroundColor="lightyellow"
+//     })
+
+//     input.addEventListener("blur",()=>{
+//         input.style.backgroundColor="lightgreen"
+//     })
+// })
+
+// // Work status button events
+// expBtn.addEventListener("click", () => {
+//     workStatus = "experienced";
+//     expBtn.style.backgroundColor = "lightblue";
+//     freshBtn.style.backgroundColor = "";
+// })
+
+// freshBtn.addEventListener("click", () => {
+//     workStatus = "fresher";
+//     freshBtn.style.backgroundColor = "lightblue";
+//     expBtn.style.backgroundColor = "";
+// })
+
+//form validation
+form.addEventListener("submit",function(e){
+    e.preventDefault()
+
+    let valid = true;
+
+    if(nameInput.value.trim() === ""){ //trim() is used for blank space
+        document.getElementById("nameError").innerText = "Name is required"
+        valid=false
+    }else{
+        document.getElementById("nameError").innerText = ""
+    }
+
+    if(emailInput.value.trim() === ""){
+        document.getElementById("emailError").innerText = "Email is required"
+        valid=false
+    }else{
+        document.getElementById("emailError").innerText = ""
+    }
+
+    if(passwordInput.value.trim() === ""){
+        document.getElementById("passError").innerText = "Password is required"
+        valid=false
+    }else if(passwordInput.value.length < 6){
+        document.getElementById("passError").innerText = "Password must be at least 6 characters"
+        valid=false
+    }else{
+        document.getElementById("passError").innerText = ""
+    }
+
+    if(mobileInput.value.trim() === "" || mobileInput.value === "+91 "){
+        document.getElementById("telError").innerText = "Mobile number is required"
+        valid=false
+    }else{
+        document.getElementById("telError").innerText = ""
+    }
+
+    if(workStatus === ""){
+        document.getElementById("workError").innerText = "Work status is required"
+        valid=false
+    }else{
+        document.getElementById("workError").innerText = ""
+    }
+
+    if(resumeInput.files.length === 0){
+        document.getElementById("rsmError").innerText = "Resume is required"
+        valid=false
+    }else{
+        document.getElementById("rsmError").innerText = ""
+    }
+
+    if(valid){
+        document.getElementById("registerform").style.backgroundColor="orange"
+
+        let user ={
+            Name : nameInput.value,
+            email : emailInput.value,
+            password : passwordInput.value,
+            mobile : mobileInput.value,
+            workStatus : workStatus,
+            resume : resumeInput.files[0].name
+        }
+
+        localStorage.setItem("user_data", JSON.stringify(user))
+
+        setTimeout(()=>{
+            window.location.href="dashboard.html"
+        },1000)
+
+    }
+})
+
+    </script>
+</body>
+
+</html>
